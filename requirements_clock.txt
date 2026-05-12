@@ -1,0 +1,5 @@
+Requirements:
+
+Python installed
+tkinter (usually included with Python)
+time (built-in Python module)
